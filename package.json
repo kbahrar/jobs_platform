@@ -1,0 +1,22 @@
+{
+    "name": "job-platform",
+    "version": "1.0.0",
+    "private": true,
+    "workspaces": [
+        "app",
+        "server"
+    ],
+    "scripts": {
+        "dev": "concurrently \"npm run dev --workspace=app\" \"npm run dev --workspace=server\"",
+        "build": "npm run build --workspace=app && npm run build --workspace=server",
+        "db:generate": "npm run db:generate --workspace=server",
+        "db:migrate": "npm run db:migrate --workspace=server",
+        "db:setup": "npm run db:setup --workspace=server",
+        "db:seed": "npm run db:seed --workspace=server",
+        "db:studio": "npm run db:studio --workspace=server"
+    },
+    "devDependencies": {
+        "concurrently": "^8.2.2",
+        "drizzle-orm": "^0.45.1"
+    }
+}

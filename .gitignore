@@ -1,0 +1,14 @@
+node_modules/
+dist/
+build/
+.env
+.env.local
+*.log
+.DS_Store
+.vercel
+.turbo
+
+# temp config artifacts
+app/app.config.timestamp_*.js
+app/vite.config.timestamp_*.js
+app/dist/.tmp/
